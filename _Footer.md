@@ -1,0 +1,1 @@
+l0-git · [Documentation](https://fabriziosalmi.github.io/l0-git/) · [Gate reference](https://fabriziosalmi.github.io/l0-git/gates/) · [Issues](https://github.com/fabriziosalmi/l0-git/issues) · MIT · Deterministic about bytes, not about intent
